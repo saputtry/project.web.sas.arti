@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Anggota Kelas - XI RPL A</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Poppins:wght@400;500;600&display=swap');
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:'Poppins',sans-serif;background:#FFF8E7;padding:20px}
+  .container{max-width:1100px;margin:auto}
+  header{text-align:center}
+  .logo{font-family:'Fredoka',sans-serif;font-size:42px;background:#E8A85C;color:white;display:inline-block;padding:5px 35px;border-radius:20px;border:4px solid #333;box-shadow:0 5px 0 #333}
+  .subtitle{background:#1E6B52;color:white;display:inline-block;padding:8px 30px;border-radius:30px;font-family:'Fredoka',sans-serif;font-size:24px;margin-top:-10px}
+  nav{display:flex;justify-content:center;gap:10px;margin:20px 0;flex-wrap:wrap}
+  nav a{text-decoration:none;background:white;padding:10px 22px;border-radius:30px;border:2px solid #333;font-weight:600;color:#333}
+  nav a.active{background:#333;color:white}
+  .search{max-width:500px;margin:0 auto 20px;text-align:center}
+  .search input{width:100%;padding:13px 20px;border-radius:30px;border:3px solid #333;font-family:'Poppins',sans-serif;font-size:15px;outline:none}
+  .search p{font-size:13px;color:#888;margin-top:8px}
+  .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}
+  .member{background:white;border:3px solid #333;border-radius:20px;padding:16px;text-align:center;box-shadow:0 4px 0 #FFD166}
+  .avatar{width:65px;height:65px;border-radius:50%;margin:auto;display:flex;align-items:center;justify-content:center;font-size:28px;font-family:'Fredoka',sans-serif;border:3px solid #333}
+  .member h3{font-family:'Fredoka',sans-serif;margin:10px 0 2px;font-size:18px}
+  .member span{font-size:12px;padding:4px 12px;border-radius:20px;display:inline-block;font-weight:600;margin-top:6px}
+  .senin{background:#FFE3EE}.senin span{background:#FF8FAB}
+  .selasa{background:#FFF3C4}.selasa span{background:#FFD93D}
+  .rabu{background:#D8F0FF}.rabu span{background:#7CC6FF}
+  .kamis{background:#EEDCFF}.kamis span{background:#D5A6FF}
+  .jumat{background:#DFFFD8}.jumat span{background:#8FE388}
+  .footer{text-align:center;margin-top:25px;color:#888;font-size:13px}
+  @media(max-width:800px){.grid{grid-template-columns:repeat(2,1fr)}}
+  @media(max-width:480px){.grid{grid-template-columns:1fr}.logo{font-size:30px}}
+</style>
+</head>
+<body>
+<div class="container">
+  <header>
+    <div class="logo">👑 XI RPL A</div><br>
+    <div class="subtitle">Anggota Kelas</div>
+    <p style="margin-top:10px;font-weight:600;color:#555">Total 34 Siswa • 5 Kelompok Piket ♥</p>
+  </header>
+
+  <nav>
+    <a href="index.html">🏠 Beranda</a>
+    <a href="anggota.html" class="active">👥 Anggota Kelas</a>
+    <a href="aturan.html">📋 Aturan Piket</a>
+  </nav>
+
+  <div class="search">
+    <input type="text" id="cari" placeholder="🔍 Cari nama temanmu... misal Anggi" onkeyup="cariNama()">
+    <p>Ketik nama buat mencari Nama Murid, otomatis ke-filter!</p>
+  </div>
+
+  <div class="grid" id="listAnggota">
+    <!-- SENIN -->
+    <div class="member senin"><div class="avatar">A</div><h3>Anggi</h3><p>XI RPL A</p><span>Piket Senin</span></div>
+    <div class="member senin"><div class="avatar">N</div><h3>Nabila</h3><p>XI RPL A</p><span>Piket Senin</span></div>
+    <div class="member senin"><div class="avatar">E</div><h3>Erisca</h3><p>XI RPL A</p><span>Piket Senin</span></div>
+    <div class="member senin"><div class="avatar">L</div><h3>Lisda</h3><p>XI RPL A</p><span>Piket Senin</span></div>
+    <div class="member senin"><div class="avatar">R</div><h3>Riza</h3><p>XI RPL A</p><span>Piket Senin</span></div>
+    <div class="member senin"><div class="avatar">I</div><h3>Ismi</h3><p>XI RPL A</p><span>Piket Senin</span></div>
+    <div class="member senin"><div class="avatar">M</div><h3>Meisal</h3><p>XI RPL A</p><span>Piket Senin</span></div>
+    <!-- SELASA -->
+    <div class="member selasa"><div class="avatar">A</div><h3>Arti</h3><p>XI RPL A</p><span>Piket Selasa</span></div>
+    <div class="member selasa"><div class="avatar">S</div><h3>Sindi</h3><p>XI RPL A</p><span>Piket Selasa</span></div>
+    <div class="member selasa"><div class="avatar">M</div><h3>Monik</h3><p>XI RPL A</p><span>Piket Selasa</span></div>
+    <div class="member selasa"><div class="avatar">T</div><h3>Tia</h3><p>XI RPL A</p><span>Piket Selasa</span></div>
+    <div class="member selasa"><div class="avatar">A</div><h3>Aryanti</h3><p>XI RPL A</p><span>Piket Selasa</span></div>
+    <div class="member selasa"><div class="avatar">J</div><h3>Julia</h3><p>XI RPL A</p><span>Piket Selasa</span></div>
+    <div class="member selasa"><div class="avatar">I</div><h3>Izza</h3><p>XI RPL A</p><span>Piket Selasa</span></div>
+    <!-- RABU -->
+    <div class="member rabu"><div class="avatar">R</div><h3>Rahayu</h3><p>XI RPL A</p><span>Piket Rabu</span></div>
+    <div class="member rabu"><div class="avatar">S</div><h3>Sifa</h3><p>XI RPL A</p><span>Piket Rabu</span></div>
+    <div class="member rabu"><div class="avatar">I</div><h3>Irfa</h3><p>XI RPL A</p><span>Piket Rabu</span></div>
+    <div class="member rabu"><div class="avatar">K</div><h3>Kanela</h3><p>XI RPL A</p><span>Piket Rabu</span></div>
+    <div class="member rabu"><div class="avatar">H</div><h3>Hilda</h3><p>XI RPL A</p><span>Piket Rabu</span></div>
+    <div class="member rabu"><div class="avatar">A</div><h3>Aurel</h3><p>XI RPL A</p><span>Piket Rabu</span></div>
+    <div class="member rabu"><div class="avatar">B</div><h3>Bayu</h3><p>XI RPL A</p><span>Piket Rabu</span></div>
+    <!-- KAMIS -->
+    <div class="member kamis"><div class="avatar">K</div><h3>Khaefah</h3><p>XI RPL A</p><span>Piket Kamis</span></div>
+    <div class="member kamis"><div class="avatar">C</div><h3>Cantika</h3><p>XI RPL A</p><span>Piket Kamis</span></div>
+    <div class="member kamis"><div class="avatar">A</div><h3>Adrinne</h3><p>XI RPL A</p><span>Piket Kamis</span></div>
+    <div class="member kamis"><div class="avatar">V</div><h3>Vita</h3><p>XI RPL A</p><span>Piket Kamis</span></div>
+    <div class="member kamis"><div class="avatar">A</div><h3>Adrian</h3><p>XI RPL A</p><span>Piket Kamis</span></div>
+    <div class="member kamis"><div class="avatar">N</div><h3>Noval</h3><p>XI RPL A</p><span>Piket Kamis</span></div>
+    <!-- JUMAT -->
+    <div class="member jumat"><div class="avatar">D</div><h3>Dian</h3><p>XI RPL A</p><span>Piket Jumat</span></div>
+    <div class="member jumat"><div class="avatar">N</div><h3>Neni</h3><p>XI RPL A</p><span>Piket Jumat</span></div>
+    <div class="member jumat"><div class="avatar">H</div><h3>Hana</h3><p>XI RPL A</p><span>Piket Jumat</span></div>
+    <div class="member jumat"><div class="avatar">A</div><h3>Andini</h3><p>XI RPL A</p><span>Piket Jumat</span></div>
+    <div class="member jumat"><div class="avatar">N</div><h3>Nadhia</h3><p>XI RPL A</p><span>Piket Jumat</span></div>
+    <div class="member jumat"><div class="avatar">W</div><h3>Wulan</h3><p>XI RPL A</p><span>Piket Jumat</span></div>
+    <div class="member jumat"><div class="avatar">D</div><h3>Dimas</h3><p>XI RPL A</p><span>Piket Jumat</span></div>
+  </div>
+
+  <p class="footer">Dibuat oleh XI RPL A • Kelas Bersih, Belajar Jadi Nyaman</p>
+</div>
+
+<script>
+function cariNama(){
+  let input = document.getElementById('cari').value.toLowerCase();
+  let cards = document.querySelectorAll('.member');
+  cards.forEach(c=>{
+    let nama = c.querySelector('h3').innerText.toLowerCase();
+    c.style.display = nama.includes(input) ? 'block' : 'none';
+  });
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aturan Piket - XI RPL A</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Poppins:wght@400;500;600;700&display=swap');
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:'Poppins',sans-serif;background:#FFF8E7;padding:20px}
+  .container{max-width:900px;margin:auto}
+  header{text-align:center}
+  .logo{font-family:'Fredoka',sans-serif;font-size:42px;background:#E8A85C;color:white;display:inline-block;padding:5px 35px;border-radius:20px;border:4px solid #333;box-shadow:0 5px 0 #333}
+  .subtitle{background:#1E6B52;color:white;display:inline-block;padding:8px 30px;border-radius:30px;font-family:'Fredoka',sans-serif;font-size:24px;margin-top:-10px}
+  nav{display:flex;justify-content:center;gap:10px;margin:20px 0;flex-wrap:wrap}
+  nav a{text-decoration:none;background:white;padding:10px 22px;border-radius:30px;border:2px solid #333;font-weight:600;color:#333}
+  nav a.active{background:#333;color:white}
+  .hero{background:#333;color:white;border-radius:20px;padding:22px;text-align:center;margin-bottom:20px}
+  .hero h2{font-family:'Fredoka',sans-serif;font-size:26px}
+  .hero p{font-size:14px;opacity:0.8;margin-top:6px}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:15px}
+  .card{background:white;border:3px solid #333;border-radius:20px;padding:18px}
+  .card h3{font-family:'Fredoka',sans-serif;font-size:20px;margin-bottom:10px;display:flex;gap:8px;align-items:center}
+  .card ul{list-style:none}
+  .card li{padding:8px 0;border-bottom:1px dashed #ddd;font-size:14.5px;line-height:1.5}
+  .card li:last-child{border:none}
+  .do{background:#DFFFD8}.do h3{color:#1E6B52}
+  .dont{background:#FFE3EE}.dont h3{color:#D6336C}
+  .time{background:#D8F0FF}
+  .sanksi{background:#FFF3C4}
+  .checklist{background:white;border:3px solid #333;border-radius:20px;padding:20px;margin-top:15px}
+  .checklist h3{font-family:'Fredoka',sans-serif;font-size:22px;margin-bottom:12px}
+  .check-item{display:flex;gap:10px;align-items:center;padding:10px;border:2px solid #eee;border-radius:14px;margin-bottom:8px;cursor:pointer;background:#FFFDF5}
+  .check-item input{width:20px;height:20px;accent-color:#1E6B52}
+  .check-item.done{opacity:0.5;text-decoration:line-through}
+  .btn{width:100%;background:#1E6B52;color:white;border:none;padding:14px;border-radius:20px;font-weight:700;font-size:16px;margin-top:10px;cursor:pointer}
+  .footer{text-align:center;margin-top:20px;color:#888;font-size:13px}
+  @media(max-width:600px){.grid{grid-template-columns:1fr}.logo{font-size:30px}}
+</style>
+</head>
+<body>
+<div class="container">
+  <header>
+    <div class="logo">👑 XI RPL A</div><br>
+    <div class="subtitle">Aturan Piket</div>
+    <p style="margin-top:10px;font-weight:600;color:#555">Biar kelas kita selalu bersih & nyaman ♥</p>
+  </header>
+
+  <nav>
+    <a href="index.html">🏠 Beranda</a>
+    <a href="anggota.html">👥 Anggota Kelas</a>
+    <a href="aturan.html" class="active">📋 Aturan Piket</a>
+  </nav>
+
+  <div class="hero">
+    <h2>⏰ Piket Wajib Dilaksanakan Setiap Hari!</h2>
+    <p>Datang 15 menit lebih awal sebelum Apel pagi dimulai</p>
+  </div>
+
+  <div class="grid">
+    <div class="card do">
+      <h3>✅ Yang HARUS Dilakukan</h3>
+      <ul>
+        <li>🧹 Menyapu lantai sampai bersih</li>
+        <li>🪣 Mengepel lantai</li>
+        <li>🪑 Merapikan meja & kursi</li>
+        <li>🗑️ Membuang sampah ke tempatnya</li>
+        <li>🧽 Menghapus papan tulis</li>
+        <li>🌿 Menyiram tanaman (kalau ada)</li>
+        <li>💡 Memastikan lampu & kipas mati saat pulang</li>
+      </ul>
+    </div>
+    <div class="card dont">
+      <h3>❌ Yang TIDAK Boleh</h3>
+      <ul>
+        <li>🚫 Titip piket ke teman tanpa izin</li>
+        <li>🚫 Pulang sebelum piket selesai</li>
+        <li>🚫 Buang sampah sembarangan</li>
+        <li>🚫 Corat-coret meja & dinding</li>
+        <li>🚫 Meninggalkan kelas kotor</li>
+        <li>🚫 Beralasan lupa jadwal piket</li>
+      </ul>
+    </div>
+    <div class="card time">
+      <h3>🕐 Jam Piket</h3>
+      <ul>
+        <li><b>Pagi:</b> 06.00 - 06.20 WIB</li>
+        <li><b>Siang / Istirahat:</b> Cek kebersihan lagi</li>
+        <li><b>Pulang:</b> 14.40 - 15.00 WIB</li>
+      </ul>
+    </div>
+    <div class="card sanksi">
+      <h3>⚠️ Kalau Lupa Piket?</h3>
+      <ul>
+        <li>1x lupa → Diingatkan & piket 2x</li>
+        <li>2x lupa → Membersihkan kelas 1 hari penuh</li>
+        <li>3x lupa → Laporan ke wali kelas</li>
+        <li><b>Ingat!</b> Piket itu tanggung jawab bareng-bareng, bukan beban satu orang.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="checklist">
+    <h3>📝 Checklist Piket Hari Ini - Coba Klik!</h3>
+    <p style="font-size:13px;color:#888;margin-bottom:12px">Klik kotak kalau tugasnya udah selesai, biar keliatan udah beres.</p>
+    <label class="check-item"><input type="checkbox" onclick="this.parentElement.classList.toggle('done')"> 🧹 Sapu lantai udah bersih</label>
+    <label class="check-item"><input type="checkbox" onclick="this.parentElement.classList.toggle('done')"> 🪣 Pel lantai udah kinclong</label>
+    <label class="check-item"><input type="checkbox" onclick="this.parentElement.classList.toggle('done')"> 🪑 Meja & kursi udah rapi</label>
+    <label class="check-item"><input type="checkbox" onclick="this.parentElement.classList.toggle('done')"> 🗑️ Sampah udah dibuang</label>
+    <label class="check-item"><input type="checkbox" onclick="this.parentElement.classList.toggle('done')"> 🧽 Papan tulis udah bersih</label>
+    <button class="btn" onclick="alert('Yeay! Makasih udah piket hari ini, XI RPL A terbaik! ♥')">Selesai Piket! 🎉</button>
+  </div>
+
+  <p class="footer">Dibuat oleh XI RPL A • Kelas Bersih, Belajar Jadi Nyaman</p>
+</div>
+</body>
+</html>

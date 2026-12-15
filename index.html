@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jadwal Piket - XI RPL A</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Poppins:wght@400;500;600&display=swap');
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:'Poppins',sans-serif;background:#FFF8E7;padding:20px}
+  .container{max-width:1100px;margin:auto}
+  header{text-align:center;margin-bottom:20px}
+  .logo{font-family:'Fredoka',sans-serif;font-size:48px;background:#E8A85C;color:white;display:inline-block;padding:5px 35px;border-radius:20px;border:4px solid #333;box-shadow:0 5px 0 #333}
+  .subtitle{background:#1E6B52;color:rgb(234, 233, 237);display:inline-block;padding:8px 30px;border-radius:30px;font-family:'Fredoka',sans-serif;font-size:26px;margin-top:-10px;position:relative;z-index:2}
+  .tagline{margin-top:10px;font-weight:600;color:#555}
+  nav{display:flex;justify-content:center;gap:10px;margin:20px 0;flex-wrap:wrap}
+  nav a{text-decoration:none;background:white;padding:10px 22px;border-radius:30px;border:2px solid #333;font-weight:600;color:#333}
+  nav a.active{background:#333;color:white}
+  .today-box{background:white;border:3px solid #333;border-radius:20px;padding:18px;text-align:center;margin-bottom:25px;box-shadow:0 5px 0 #FFD166}
+  .today-box h2{font-family:'Fredoka',sans-serif;font-size:22px}
+  .today-box p{font-size:14px;color:#777;margin:5px 0 12px}
+  .today-box button{background:#360eeb;color:white;border:none;padding:10px 22px;border-radius:20px;font-weight:600;cursor:pointer}
+  .jadwal{display:grid;grid-template-columns:repeat(5,1fr);gap:15px}
+  .card{border-radius:20px;padding:16px;border:3px solid;text-align:left}
+  .card h3{font-family:'Fredoka',sans-serif;font-size:26px;text-align:center;padding:8px;border-radius:12px;margin-bottom:12px}
+  .card ul{list-style:none}
+  .card li{padding:7px 0;border-bottom:1px dashed rgba(184, 215, 11, 0.15);font-weight:500}
+  .card li::before{content:"• ";font-weight:700}
+  .senin{background:#FFE3EE;border-color:#FF6B9D}.senin h3{background:#FF8FAB}
+  .selasa{background:#FFF3C4;border-color:#FFC93C}.selasa h3{background:#FFD93D}
+  .rabu{background:#D8F0FF;border-color:#4AA8FF}.rabu h3{background:#7CC6FF}
+  .kamis{background:#EEDCFF;border-color:#B983FF}.kamis h3{background:#D5A6FF}
+  .jumat{background:#DFFFD8;border-color:#5ECB5A}.jumat h3{background:#8FE388}
+  .tugas{background:white;border:3px solid #333;border-radius:20px;padding:20px;margin-top:25px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:15px;align-items:center}
+  .tugas h3{font-family:'Fredoka',sans-serif;font-size:24px}
+  .tugas ul{list-style:none}
+  .tugas li{margin:6px 0}
+  footer{text-align:center;margin-top:25px;color:#888;font-size:13px}
+  @media(max-width:800px){.jadwal{grid-template-columns:1fr 1fr}.logo{font-size:32px}}
+  @media(max-width:480px){.jadwal{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="container">
+  <header>
+    <div class="logo">👑 XI RPL A</div><br>
+    <div class="subtitle">Jadwal Piket</div>
+    <p class="tagline">♥ Kelas Bersih, Belajar Jadi Nyaman ♥</p>
+  </header>
+
+  <nav>
+    <a href="index.html" class="active">🏠 Beranda</a>
+    <a href="anggota.html">👥 Anggota Kelas</a>
+    <a href="aturan.html">✅ Aturan Piket</a>
+  </nav>
+
+  <div class="today-box">
+    <h2>✨ Piket Hari Ini ✨</h2>
+    <p>Cek jadwal di bawah ya, jangan sampai lupa!</p>
+    <button onclick="alert('Semangat piket hari ini! Kelas bersih, belajar nyaman!')">Lihat Jadwal Lengkap ⬇️</button>
+  </div>
+
+  <div class="jadwal" id="jadwal">
+    <div class="card senin"><h3>Senin</h3><ul><li>Anggi</li><li>Nabila</li><li>Erisca</li><li>Lisda</li><li>Riza</li><li>Ismi</li><li>Meisal</li></ul><p style="text-align:center;margin-top:12px">🧹</p></div>
+    <div class="card selasa"><h3>Selasa</h3><ul><li>Arti</li><li>Sindi</li><li>Monik</li><li>Tia</li><li>Aryanti</li><li>Julia</li><li>Izza</li></ul><p style="text-align:center;margin-top:12px">🧹</p></div>
+    <div class="card rabu"><h3>Rabu</h3><ul><li>Rahayu</li><li>Sifa</li><li>Irfa</li><li>Kanela</li><li>Hilda</li><li>Aurel</li><li>Bayu</li></ul><p style="text-align:center;margin-top:12px">🪣</p></div>
+    <div class="card kamis"><h3>Kamis</h3><ul><li>Khaefah</li><li>Cantika</li><li>Adrinne</li><li>Vita</li><li>Adrian</li><li>Noval</li></ul><p style="text-align:center;margin-top:12px">🧹</p></div>
+    <div class="card jumat"><h3>Jumat</h3><ul><li>Dian</li><li>Neni</li><li>Hana</li><li>Andini</li><li>Nadhia</li><li>Wulan</li><li>Dimas</li></ul><p style="text-align:center;margin-top:12px">🧹</p></div>
+  </div>
+
+  <div class="tugas" id="tugas">
+    <div><h3>Bersama Menjaga<br>Kebersihan Kelas ♥</h3><p style="color:#777;font-size:14px">Jangan lupa laksanakan tugas piketmu!</p></div>
+    <ul>
+      <li>☑️ Sapu lantai</li>
+      <li>☑️ Pel lantai</li>
+      <li>☑️ Rapikan meja & kursi</li>
+      <li>☑️ Buang sampah</li>
+      <li>☑️ Jaga kebersihan kelas 😊</li>
+    </ul>
+  </div>
+
+  <footer>Dibuat oleh XI RPL A • Kelas Bersih, Belajar Jadi Nyaman</footer>
+</div>
+</body>
+</html>
